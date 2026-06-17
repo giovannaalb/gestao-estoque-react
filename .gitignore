@@ -1,0 +1,13 @@
+# FRONTEND
+node_modules/
+dist/
+build/
+
+# BACKEND
+bin/
+obj/
+*.user
+*.suo
+
+appsettings.Development.json
+.DS_Store
